@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111019">
+<meta name="description" content="The Freedom Souls — Reggae roots, lovers rock y reggae romántico desde Guadalajara, México.">
+<title>The Freedom Souls | Official</title>
+<style>
+:root{
+ --bg:#111019;--bg2:#171322;--panel:#1c1928;--purple:#7650a8;--purple2:#38205e;
+ --green:#39875b;--green2:#286b45;--cream:#eeeaf2;--muted:#b5adbf;
+ --line:rgba(238,234,242,.13);--red:#a7464e;--yellow:#c5a65c;
+ --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 48px));margin:auto}
+header{position:absolute;z-index:10;top:0;left:0;width:100%;border-bottom:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(10,9,15,.75),transparent)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:800;letter-spacing:.15em;font-size:.78rem;line-height:1.1}
+.brand span{display:block;color:#c4b1dd;font-weight:500;font-size:.58rem;letter-spacing:.28em;margin-top:7px}
+nav{display:flex;align-items:center;gap:26px}
+nav a,.lang{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:#ded9e5;transition:.2s}
+nav a:hover,.lang:hover{color:#a9d6b8}
+.lang{border:1px solid var(--line);background:rgba(20,17,29,.65);padding:8px 10px;border-radius:3px;color:var(--cream)}
+.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px}
+.hero{min-height:780px;display:flex;align-items:center;position:relative;overflow:hidden;background:
+ linear-gradient(90deg,rgba(13,11,20,.97) 0%,rgba(17,14,27,.84) 43%,rgba(16,13,25,.55) 100%),
+ url("assets/freedom-souls-live-purple.jpg") center 42%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 72% 43%,rgba(106,54,164,.26),transparent 42%),radial-gradient(ellipse at 17% 83%,rgba(38,126,76,.2),transparent 35%)}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:190px;background:linear-gradient(transparent,var(--bg))}
+.hero-content{position:relative;z-index:1;padding:150px 0 130px;max-width:760px}
+.kicker{font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:#bca8d7;display:flex;align-items:center;gap:13px}
+.kicker:before{content:"";width:34px;height:1px;background:var(--green)}
+.logo-mark{margin:38px 0 25px;max-width:720px}
+.logo-mark .the{font-size:.74rem;letter-spacing:.55em;color:#c9bed5;margin-left:8px}
+.logo-mark h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(4rem,10vw,8.2rem);line-height:.79;letter-spacing:-.075em;margin:12px 0 0;font-weight:700;text-shadow:0 5px 40px rgba(0,0,0,.5)}
+.logo-mark h1 em{font-style:normal;color:#d8c9e9}
+.crown{color:#c5a65c;font-size:1.45rem;margin-left:9px;vertical-align:middle}
+.hero-sub{font-size:1.02rem;color:#d0c9d8;max-width:480px;margin:30px 0 32px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border:1px solid rgba(255,255,255,.35);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;transition:.25s}
+.btn.primary{background:var(--green2);border-color:var(--green2)}
+.btn:hover{transform:translateY(-2px);border-color:#bda4dc;background:var(--purple2)}
+.hero-note{position:absolute;z-index:2;right:4%;bottom:78px;color:#c9c1d2;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;writing-mode:vertical-rl}
+section{padding:110px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}
+.eyebrow{font-size:.67rem;letter-spacing:.28em;text-transform:uppercase;color:#9d83bd}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.5rem,5vw,4.4rem);font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:12px 0 0}
+.section-intro{max-width:410px;color:var(--muted);font-size:.93rem}
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.story-copy p{color:#c6bfce;max-width:560px}
+.story-image{position:relative}
+.story-image img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;filter:saturate(.82)}
+.story-image:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(139,104,183,.55);z-index:-1}
+.stats{display:flex;gap:35px;margin-top:35px}
+.stat strong{font-family:Georgia,serif;font-size:2rem;font-weight:400;display:block}
+.stat span{font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:#a9a0b4}
+.music{background:linear-gradient(135deg,#191526,#121b17 95%)}
+.music-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.music-card{background:rgba(255,255,255,.035);border:1px solid var(--line);padding:25px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.music-card:hover{border-color:rgba(130,94,176,.8);transform:translateY(-4px)}
+.disc{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle,#171322 0 8%,#b6a4ca 9% 12%,#392353 13% 45%,#171322 46% 48%,#604582 49% 100%);box-shadow:0 0 30px rgba(110,74,153,.2)}
+.music-card small{color:#a88fc7;letter-spacing:.18em;text-transform:uppercase;font-size:.62rem}
+.music-card h3{font-family:Georgia,serif;font-size:1.65rem;font-weight:400;margin:8px 0}
+.music-card p{color:var(--muted);font-size:.82rem;margin:0}
+.photo-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}
+.photo-grid img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.photo-grid .photo-tall{min-height:450px}
+.photo-grid .photo-small{display:grid;grid-template-rows:1fr auto;gap:18px}
+.photo-caption{padding:20px;background:var(--panel);border:1px solid var(--line)}
+.photo-caption span{color:#a88fc7;font-size:.63rem;letter-spacing:.2em;text-transform:uppercase}
+.photo-caption p{margin:7px 0 0;color:#c9c2d1;font-family:Georgia,serif;font-size:1.3rem}
+.booking{background:radial-gradient(ellipse at 80% 40%,rgba(53,108,72,.2),transparent 35%),#171322;text-align:center}
+.booking h2{max-width:700px;margin:15px auto}
+.booking p{color:var(--muted);max-width:520px;margin:22px auto 30px}
+footer{padding:35px 0;border-top:1px solid var(--line);color:#9e96a9;font-size:.68rem;letter-spacing:.1em}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.socials{display:flex;gap:20px}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:81px;left:0;width:100%;padding:22px 24px;background:#171322;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}.menu{display:block}.nav{height:72px}
+ .hero{min-height:720px;background-position:58% center}
+ .hero-content{padding-top:140px}.hero-note{display:none}
+ .story-grid{grid-template-columns:1fr;gap:42px}
+ .music-grid{grid-template-columns:1fr 1fr}
+ .section-head{display:block}.section-intro{margin-top:18px}
+}
+@media(max-width:520px){
+ .container{width:min(100% - 34px,var(--max))}
+ section{padding:78px 0}
+ .hero{min-height:690px}
+ .logo-mark h1{font-size:clamp(3.7rem,17vw,5.4rem)}
+ .music-grid{grid-template-columns:1fr}
+ .photo-grid{grid-template-columns:1fr}
+ .photo-grid .photo-tall{min-height:280px}
+ .photo-grid img{min-height:230px}
+ .stats{gap:20px}
+ .stat strong{font-size:1.6rem}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#inicio">THE FREEDOM SOULS<span>GUADALAJARA · MÉXICO</span></a>
+  <nav id="mainNav">
+   <a href="#historia">La banda</a><a href="#musica">Música</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
+  </nav>
+  <div style="display:flex;gap:10px;align-items:center">
+   <select class="lang" aria-label="Idioma"><option>ES</option><option>EN</option><option>FR</option><option>PT</option></select>
+   <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="container hero-content">
+  <div class="kicker">Reggae roots · Lovers rock · Romantic reggae</div>
+  <div class="logo-mark">
+   <div class="the">THE</div>
+   <h1>Freedom<span class="crown">♛</span><br><em>Souls</em></h1>
+  </div>
+  <p class="hero-sub">Desde Guadalajara, México. Reggae con raíces, elegancia y sentimiento.</p>
+  <div class="actions">
+   <a class="btn primary" href="#musica">Explorar música</a>
+   <a class="btn" href="#contacto">Booking &amp; prensa</a>
+  </div>
+ </div>
+ <div class="hero-note">Una voz · Muchas raíces · Un mismo sentimiento</div>
+</section>
+
+<section id="historia">
+ <div class="container">
+  <div class="section-head">
+   <div><div class="eyebrow">Quiénes somos</div><h2>Una historia<br>con raíces.</h2></div>
+   <p class="section-intro">The Freedom Souls nace en Guadalajara a finales de 2017. Una propuesta que recorre el reggae roots, el lovers rock y los sonidos románticos del género.</p>
+  </div>
+  <div class="story-grid">
+   <div class="story-copy">
+    <p>Con una identidad construida desde el respeto por las raíces del reggae y una sensibilidad propia, la banda conecta clásicos, versiones en español y nuevas composiciones.</p>
+    <p>En esta etapa, canciones originales como <em>“Mi Calma”</em> abren camino a una nueva faceta creativa, sin perder la esencia que ha acompañado al proyecto.</p>
+    <div class="stats"><div class="stat"><strong>2017</strong><span>Desde Guadalajara</span></div><div class="stat"><strong>Roots</strong><span>Identidad musical</span></div></div>
+   </div>
+   <div class="story-image"><img src="assets/freedom-souls-live-green.jpg" alt="The Freedom Souls en concierto con iluminación verde"></div>
+  </div>
+ </div>
+</section>
+
+<section class="music" id="musica">
+ <div class="container">
+  <div class="section-head">
+   <div><div class="eyebrow">Escucha</div><h2>El sonido<br>de The Souls.</h2></div>
+   <p class="section-intro">Versiones que honran la tradición y canciones que cuentan nuevas historias. Próximamente, más música original.</p>
+  </div>
+  <div class="music-grid">
+   <article class="music-card"><div class="disc"></div><div><small>Original · Nueva etapa</small><h3>Mi Calma</h3><p>Una canción romántica con el sello de The Freedom Souls.</p></div></article>
+   <article class="music-card"><div class="disc"></div><div><small>EP · En preparación</small><h3>Cultivando las raíces</h3><p>Un recorrido por los sonidos que dieron forma a la banda.</p></div></article>
+   <article class="music-card"><div class="disc"></div><div><small>Sesiones y versiones</small><h3>Live &amp; Covers</h3><p>Reggae clásico, adaptaciones en español y presentaciones en vivo.</p></div></article>
+  </div>
+  <p style="color:#958ba2;font-size:.72rem;margin-top:18px">* Contenido provisional. En la siguiente etapa añadiremos los enlaces oficiales de YouTube y plataformas.</p>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="container">
+  <div class="section-head">
+   <div><div class="eyebrow">En vivo</div><h2>La energía<br>del escenario.</h2></div>
+   <p class="section-intro">Una muestra de la atmósfera visual de sus presentaciones: luces violetas, verdes y la fuerza de la música en directo.</p>
+  </div>
+  <div class="photo-grid">
+   <img class="photo-tall" src="assets/freedom-souls-live-purple.jpg" alt="The Freedom Souls en vivo con luces moradas">
+   <div class="photo-small">
+    <img src="assets/freedom-souls-live-green.jpg" alt="The Freedom Souls en vivo con luces verdes">
+    <div class="photo-caption"><span>Live atmosphere</span><p>Roots, soul &amp; connection.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="booking" id="contacto">
+ <div class="container">
+  <div class="eyebrow">Contacto · Booking · Press</div>
+  <h2>Conectemos a través de la música.</h2>
+  <p>Para contrataciones, colaboraciones, prensa y próximas presentaciones de The Freedom Souls.</p>
+  <a class="btn primary" href="mailto:">Solicitar información</a>
+  <p style="font-size:.68rem;margin-top:20px">El correo y las redes oficiales se agregarán cuando la banda confirme los datos de contacto.</p>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="container footer-inner">
+  <span>© <span id="year"></span> THE FREEDOM SOULS · GUADALAJARA, MÉXICO</span>
+  <div class="socials"><a href="#inicio">Instagram</a><a href="#inicio">YouTube</a><a href="#inicio">Facebook</a></div>
+  <a href="#inicio">Volver arriba ↑</a>
+ </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body>
+</html>
